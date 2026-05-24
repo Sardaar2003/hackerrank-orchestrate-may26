@@ -31,3 +31,8 @@ data/index/
 data/embeddings/
 *.sqlite
 *.db
+code/.cache/
+runs/
+*.zip
+*.npy
+*.pkl
